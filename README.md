@@ -13,4 +13,4 @@ A computer vision project exploring controllable image generation using text pro
 ## Project Documents
 
 - [Project Report](./project-report.pdf)
-- [Project Presentation](./project-presentation.pdf)
+- [Project Presentation](./project-presentation.pptx)
